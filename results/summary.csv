@@ -1,0 +1,5 @@
+Experiment,Time (s),Memory (MB)
+1 Node Basic,14.57,33.64
+1 Node Optimized,12.93,33.39
+3 Nodes Basic,11.49,33.51
+3 Nodes Optimized,12.68,33.6
